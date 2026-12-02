@@ -2,7 +2,7 @@
 
 Map-based boarding house search and messaging for students, workers and other renters, without Facebook scrolling.
 
-Live demo: https://20250538-stack.github.io/BoardNear-T/
+Live demo: https://20250538-stack.github.io/THBoard-Near/
 
 ## Problem
 
