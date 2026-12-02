@@ -8,6 +8,7 @@ Live demo: https://20250538-stack.github.io/THBoard-Near/
 
 - Students, workers and other renters have to ask around or scroll through Facebook posts to find a room near their school, workplace or the city, which is slow and scattered.
 - It is hard to tell how far a room is, or whether it has WiFi or a private bathroom, until you visit or message the landlord.
+- Owner have no organized platform to post available and reach potential renters.
 
 ## Target Users
 
