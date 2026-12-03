@@ -1,18 +1,3 @@
-/* =====================================================================
-   BoardNear - script.js
-   Isang file na para sa lahat ng pages (home, find, post, login, messages).
-   Order ng sections:
-     1. CONFIG & HELPERS   (dating config.js)
-     2. DATA               (dating data.js)
-     3. AUTH               (dating auth.js)
-     4. MAPS               (dating maps.js)
-     5. HOME PAGE          (dating page-home.js)
-     6. FIND PAGE          (dating page-find.js)
-     7. POST PAGE          (dating page-post.js)
-     8. LOGIN PAGE         (dating page-login.js)
-     9. MESSAGES PAGE      (dating page-messages.js)
-    10. MAIN / START       (dating main.js)
-   ===================================================================== */
 "use strict";
 
 
